@@ -17,17 +17,17 @@
     "test": "tsx --test src/*.test.ts"
   },
   "dependencies": {
-    "@aws-sdk/client-sesv2": "^3.1177.0",
+    "@aws-sdk/client-sesv2": "^3.1184.0",
     "@react-email/components": "^1.0.12",
     "@react-email/render": "^2.3.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "react-email": "^6.11.16"
+    "react-email": "^6.11.18"
   },
   "devDependencies": {
     "@react-email/preview-server": "^5.2.11",
-    "@react-email/ui": "^6.11.16",
-    "@types/node": "^26.6.10",
+    "@react-email/ui": "^6.11.18",
+    "@types/node": "^26.6.11",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@typescript/native": "npm:typescript@^7.0.2",
